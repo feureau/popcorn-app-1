@@ -20,9 +20,9 @@
   "dependencies": {
     "clivas": "0.1.4",
     "network-address": "0.0.4",
-    "ip": "0.3.0",
-    "node-uuid": "1.4.1",
-    "adm-zip": "0.4.4",
+    "ip": "2.0.1",
+    "node-uuid": "1.4.8",
+    "adm-zip": "0.6.0",
     "numeral": "1.5.3",
     "jschardet": "1.1.0",
     "iconv-lite": "0.2.11",
@@ -30,12 +30,12 @@
     "moviedb": "0.1.1",
     "emitter": "0.0.1",
     "xmlrpc": "1.2.0",
-    "request": "2.34.0",
+    "request": "2.88.2",
     "peerflix": "0.1.6",
     "cheerio": "0.13.1",
-    "express": "3.4.8",
+    "express": "4.22.0",
     "url": "0.7.9",
-    "socket.io": "0.9.16",
+    "socket.io": "2.5.0",
     "URIjs": "1.12.1"
   },
   "devDependencies": {
@@ -43,7 +43,7 @@
     "grunt-contrib-compass": "0.7.2",
     "grunt-contrib-sass": "0.7.3",
     "grunt-contrib-watch": "0.6.0",
-    "grunt": "0.4.4",
+    "grunt": "1.5.3",
     "grunt-node-webkit-builder": "0.1.17"
   }
 }
